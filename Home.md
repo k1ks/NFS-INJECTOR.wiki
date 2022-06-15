@@ -32,7 +32,7 @@ The first boot is the most important because NFS learns from the system to best 
 
 The first boot is the most important because NFS learns from the system to best balance the optimization.  This may take some time
 
-## Features ( Basic/Pro )
+## Features
 
 > - Smart control is an NFS feature, an auto settings depending on your device using several variables for the best experience
 Also, If you feel that the current I/O scheduler/CPU governor/TCP congestion algorithm choosen by NFS isnt working for you, you can change them with the manager
