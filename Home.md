@@ -128,3 +128,5 @@ Purchasing the Pro version not only opens the doors to addition features, but al
 NFS Basic : Free / NFS Pro : 2.50€ or 3$
 Here are some feedbacks, please note that this channel is not updated all the time
 @nfsprofeedbacks
+
+![](https://zupimages.net/up/22/24/28az.jpg)
