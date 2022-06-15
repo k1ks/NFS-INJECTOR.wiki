@@ -130,3 +130,46 @@ Here are some feedbacks, please note that this channel is not updated all the ti
 @nfsprofeedbacks
 
 ![](https://zupimages.net/up/22/24/28az.jpg)
+
+After payment send PM with your proof of payment, including transaction ID to any admins. 
+Then wait for their reply. But please be patient, as they have personal lives outside of this project
+
+## Reset NFS 
+
+In some cases, it will be necessary to reset the program in order to start again with the Smart Control choices
+Like for change kernel .
+Go to Manager in settings > module parameters > Delete data folder then reboot
+
+## Frequently Asked Questions
+
+> - How to install NFS ?
+
+Flash with Magisk Manager or Nfs Manager
+
+> - Works with this or that device, rom kernel ?
+
+Universal module, so yes
+
+> - Works with Magnetar, Fde , Lspeed, Lkt, or another tweaks ?
+
+No, risk of conflict
+
+> - I wish to change kernel ?
+
+Reset Nfs and flash the kernel
+
+> - Lag device after a day ?
+
+A device must be rebooted once a day
+
+> - How to uninstall NFS ?
+
+Delete it with Magisk manager or reflash the same zip
+
+ > - No internet access after having Dns custom activity ?
+
+Change dns, some isp blocks access
+
+> - What to do with lag ?
+
+Try to change settings
