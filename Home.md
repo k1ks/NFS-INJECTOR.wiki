@@ -111,7 +111,9 @@ Note that DNS's will not affect ping
 Protect your children and family from gaining access to bad web sites and protect your devices from being infected with Malware or Ransomware.
 This feature needs magisk host service enabled
 
-## Free version ( Basic )  and Paid version ( Pro )
+## Pro version ( Paid )
+
+![](https://zupimages.net/up/22/24/mrc0.jpg)
 
 NFS Pro is a whole new level of performance, compared to Basic, with some new and innovative features added.
 As always, the Basic is free, but Pro is also available for a nominal fee.
