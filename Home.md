@@ -118,3 +118,13 @@ Note that DNS's will not affect ping
 > - Ads-Killer : The Ultimate Unified Hosts file for protecting your network, smartphones and Wi-Fi devices against millions of bad web sites. 
 Protect your children and family from gaining access to bad web sites and protect your devices from being infected with Malware or Ransomware.
 This feature needs magisk host service enabled
+
+## Free version ( Basic )  and Paid version ( Pro )
+
+NFS Pro is a whole new level of performance, compared to Basic, with some new and innovative features added.
+As always, the Basic is free, but Pro is also available for a nominal fee.
+Purchasing the Pro version not only opens the doors to addition features, but also affords you access to builds earlier than what is available for Basic.
+
+NFS Basic : Free / NFS Pro : 2.50€ or 3$
+Here are some feedbacks, please note that this channel is not updated all the time
+@nfsprofeedbacks
