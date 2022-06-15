@@ -24,3 +24,11 @@ Manager : https://github.com/sunilpaulmathew/NFSManager/releases/latest
 
 NFS must not in any circumstances be combined with kernel tweaks , risk of conflicts.
 All support will be dropped otherwise
+#First Boot
+
+The first boot is the most important because NFS learns from the system to best balance the optimization.  This may take some time
+
+## First Boot
+
+The first boot is the most important because NFS learns from the system to best balance the optimization.  This may take some time
+
