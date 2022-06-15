@@ -12,14 +12,6 @@ This Module is Universal , It works on all OS with all kernels (EAS/HMP), Except
 The program supports the most common arm , 32/64 bits.
 Module installed in Magisk with Nfs Manager for control it is mandatory
 
-## Downloads
-
-Pling : https://www.pling.com/p/1809322
-
-Mirror : https://www.mediafire.com/folder/u96049lf1eurr/NFS_INJECTOR
-
-Manager : https://github.com/sunilpaulmathew/NFSManager/releases/latest
-
 ## Conflicts 
 
 NFS must not in any circumstances be combined with kernel tweaks , risk of conflicts.
