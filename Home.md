@@ -21,6 +21,18 @@ All support will be dropped otherwise
 
 The first boot is the most important because NFS learns from the system to best balance the optimization.  This may take some time
 
+## NFS INJECTOR TOOL
+
+Develop under Android terminal emulator, this tool controls several additional elements :
+
+- Registration Key
+- Clear License 
+- Optimizer Dex
+- Revert Optimizer Dex
+- Ads Killer Update 
+
+To open it Termux is needed, then type 'su' then 'injector'.
+
 ## Features
 
 > - Smart control is an NFS feature, an auto settings depending on your device using several variables for the best experience
