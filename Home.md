@@ -178,3 +178,7 @@ Change dns, some isp blocks access
 > - What to do with lag ?
 
 Try to change settings
+
+> - System Fealure in log ?
+
+Remove any cracking tools in your system and do clean flash of your ROM
