@@ -21,7 +21,7 @@ All support will be dropped otherwise
 
 The first boot is the most important because NFS learns from the system to best balance the optimization.  This may take some time
 
-## NFS INJECTOR TOOL
+## Nfs Injector Tool
 
 Develop under Android terminal emulator, this tool controls several additional elements :
 
