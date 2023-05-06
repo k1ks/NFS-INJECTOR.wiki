@@ -9,8 +9,8 @@ This Module is Universal , It works on all OS with all kernels (EAS/HMP), Except
 
 ## Requirements
 
-The program supports the most common arm , 32/64 bits.
-Module installed in Magisk with Nfs Manager for control it is mandatory
+The program supports the most common ARM64 , ARM32 is depracted 
+Module installed in Magisk/KernelSu with Nfs Manager for control it is mandatory
 
 ## Conflicts 
 
